@@ -6,14 +6,18 @@ Every script in [`labs/`](./labs/) is **100% standalone Python standard library*
 
 ---
 
-## 🎁 Free & Pro Engineering Packs
+## 🎁 Free 2027 Engineering Packs, Tools & Pro Kits
 
 | Resource | What's Inside | Link |
 | :--- | :--- | :--- |
-| **🆓 FREE Senior SQL & Bug Starter Pack (`$0`)** | 5 High-Res Architecture Blueprints + SQL Cheat Sheet + 5 Focus MP3s | **[Download Free (`$0`) →](https://gabbler407.gumroad.com/l/muyuv?price=0&wanted=true)** |
+| **🎁 FREE 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit (`$0`)** | 4-Page Visual PDF: 48 Exam & Production Hacks + 7 AWS/LLM FinOps Cost Fixes (Instant Download) | **[Get the Free 2027 PDF Kit →](https://gabrielnino.com/free-kit/)** |
+| **🆓 FREE Senior SQL & Bug Starter Pack (`$0` PWYW)** | 5 High-Res Architecture Blueprints + SQL Cheat Sheet + 5 Focus MP3s on Gumroad | **[Download Free (`$0`) →](https://gabbler407.gumroad.com/l/muyuv?price=0&wanted=true)** |
 | **⚡ 50 Production Bugs & SQL Disasters Deck (`$7` — `30% OFF` w/ `GATTODEV30`)** | 17-Page Illustrated Post-Mortem Deck + 2-Page PR Security Checklist + **All 30 Runnable Exploit/Fix Scripts** | **[Unlock for `$4.90` w/ code `GATTODEV30` →](https://gabbler407.gumroad.com/l/gattodev-bugs/GATTODEV30)** |
-| **🧪 60-Second Interactive Senior Bug Quiz** | Test your production survival rank in the browser (`0–15` Scoreboard) | **[Play the 60s Quiz →](https://gabhack.github.io/mochacat-store/quiz.html)** |
-| **📘 30-Blueprint Senior System Design Playbook (`$19`)** | Complete Distributed Systems, Caching, Sharding & AppSec Reference | **[View Playbook →](https://gabbler407.gumroad.com/l/yhfgla/GATTODEV30)** |
+| **🧩 AWS FinOps Guard — VS Code / Cursor Extension (`.vsix`)** | Audit AWS JSON snapshots & LLM token waste locally in 1 click (Zero cloud creds sent) | **[Download `.vsix` Release →](https://github.com/gabhack/aws-finops-guard/releases/latest)** |
+| **🛠️ 100 Free AWS & LLM FinOps Calculators** | Browser-only cost estimators (Bedrock, GPU, Kafka/MSK, NAT GW, EBS gp3, Lambda) — zero signup | **[Open 100 Free Calculators →](https://gabrielnino.com/aws-cloud-tools/)** |
+| **🧪 Free Multi-Cloud & AI Cert Simulator (`4,220` Qs)** | Interactive study mode & 72 study guides for AWS, Azure, GCP, FinOps & Security exams | **[Launch Free Simulator →](https://gabrielnino.com/cloudcert-lab/)** |
+| **📘 Production MCP Servers & AI Agents Handbook (Amazon KDP)** | Complete Python FastMCP, Auth, Guardrails & Production Deployment Reference (Paperback & Kindle) | **[View on Amazon →](https://www.amazon.com/dp/B0HVHRX4YP)** |
+| **📕 30-Blueprint Senior System Design Playbook (`$19`)** | Complete Distributed Systems, Caching, Sharding & AppSec Reference | **[View Playbook →](https://gabbler407.gumroad.com/l/yhfgla/GATTODEV30)** |
 
 ---
 
