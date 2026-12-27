@@ -12,12 +12,13 @@ Every script in [`labs/`](./labs/) is **100% standalone Python standard library*
 | :--- | :--- | :--- |
 | **🎁 FREE 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit (`$0`)** | 4-Page Visual PDF: 48 Exam & Production Hacks + 7 AWS/LLM FinOps Cost Fixes (Instant Download) | **[Get the Free 2027 PDF Kit →](https://gabrielnino.com/free-kit/)** |
 | **🆓 FREE Senior SQL & Bug Starter Pack (`$0` PWYW)** | 5 High-Res Architecture Blueprints + SQL Cheat Sheet + 5 Focus MP3s on Gumroad | **[Download Free (`$0`) →](https://gabbler407.gumroad.com/l/muyuv?price=0&wanted=true)** |
-| **⚡ 50 Production Bugs & SQL Disasters Deck (`$7` — `30% OFF` w/ `GATTODEV30`)** | 17-Page Illustrated Post-Mortem Deck + 2-Page PR Security Checklist + **All 30 Runnable Exploit/Fix Scripts** | **[Unlock for `$4.90` w/ code `GATTODEV30` →](https://gabbler407.gumroad.com/l/gattodev-bugs/GATTODEV30)** |
-| **🧩 AWS FinOps Guard — VS Code / Cursor Extension (`.vsix`)** | Audit AWS JSON snapshots & LLM token waste locally in 1 click (Zero cloud creds sent) | **[Download `.vsix` Release →](https://github.com/gabhack/aws-finops-guard/releases/latest)** |
+| **⚡ 50 Production Bugs & SQL Disasters Deck (`$2.99` One-Time)** | 17-Page Illustrated Post-Mortem Deck + 2-Page PR Security Checklist + **All 30 Runnable Exploit/Fix Scripts** | **[Unlock for `$2.99` →](https://gabbler407.gumroad.com/l/gattodev-bugs)** |
+| **🧩 AWS FinOps Guard — VS Code / Cursor Extension (`v1.1.2` `.vsix` · Pro `$7`)** | Audit AWS JSON snapshots & LLM token waste locally in 1 click (Zero cloud creds sent) | **[Download `v1.1.2` `.vsix` →](https://github.com/gabhack/aws-finops-guard/releases/latest)** · **[Pro `$7` →](https://gabbler407.gumroad.com/l/aws-finops-guard-pro)** |
+| **🔎 48h Async AWS & LLM FinOps Audit (`$99` Flat)** | Done-for-you senior architect cost review + PR-ready Terraform savings roadmap in 48 hours | **[Audit Details →](https://gabrielnino.com/finops-audit/)** · **[Book `$99` →](https://gabbler407.gumroad.com/l/aws-finops-audit-99)** |
 | **🛠️ 100 Free AWS & LLM FinOps Calculators** | Browser-only cost estimators (Bedrock, GPU, Kafka/MSK, NAT GW, EBS gp3, Lambda) — zero signup | **[Open 100 Free Calculators →](https://gabrielnino.com/aws-cloud-tools/)** |
-| **🧪 Free Multi-Cloud & AI Cert Simulator (`4,220` Qs)** | Interactive study mode & 72 study guides for AWS, Azure, GCP, FinOps & Security exams | **[Launch Free Simulator →](https://gabrielnino.com/cloudcert-lab/)** |
+| **🧪 Free Multi-Cloud & AI Cert Simulator (`4,220` Qs · Pro `$3.99`)** | Interactive study mode & 69+ study guides for AWS, Azure, GCP, FinOps & Security exams | **[Launch Free Simulator →](https://gabrielnino.com/cloudcert-lab/)** · **[Pro Vault `$3.99` →](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)** |
 | **📘 Production MCP Servers & AI Agents Handbook (Amazon KDP)** | Complete Python FastMCP, Auth, Guardrails & Production Deployment Reference (Paperback & Kindle) | **[View on Amazon →](https://www.amazon.com/dp/B0HVHRX4YP)** |
-| **📕 30-Blueprint Senior System Design Playbook (`$19`)** | Complete Distributed Systems, Caching, Sharding & AppSec Reference | **[View Playbook →](https://gabbler407.gumroad.com/l/yhfgla/GATTODEV30)** |
+| **📕 30-Blueprint Senior System Design Playbook (`$4.99`)** | Complete Distributed Systems, Caching, Sharding & AppSec Reference (or [Code & Chill Pro Bundle `$4.99`](https://gabbler407.gumroad.com/l/vwfhp)) | **[Unlock Playbook `$4.99` →](https://gabbler407.gumroad.com/l/yhfgla)** |
 
 ---
 
@@ -47,5 +48,11 @@ python3 labs/00_timing_attack_vs_constant_time.py
 5. **AI Tool Calls:** Treat all LLM outputs as untrusted user input behind deterministic backend policy limits.
 
 ---
+
+## Built by Gabriel Niño · Ecosystem & Services
+- **Main Hub (42 KDP Books, Blog & Open-Source Tools):** [gabrielnino.com](https://gabrielnino.com/)
+- **48h Async AWS & LLM FinOps Audit (`$99`):** [gabrielnino.com/finops-audit](https://gabrielnino.com/finops-audit/) ([Direct Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
+- **Live AI & MCP Engineering Workshops:** [gabrielnino.com/taller-ia](https://gabrielnino.com/taller-ia/)
+- **Custom MCP & Cloud Architecture Sprints:** [gabrielnino.com/sprints](https://gabrielnino.com/sprints/)
 
 ⭐ **Star this repo** and **[Subscribe to @gattodev on YouTube](https://www.youtube.com/@gattodev?sub_confirmation=1)** for weekly 60FPS & widescreen cybersecurity and system design breakdowns!
